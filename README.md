@@ -1,5 +1,7 @@
 # EDU OFFICE (bản thử nghiệm)
 
+![Biểu tượng các ứng dụng](bieu-tuong.png)
+
 Bộ phần mềm văn phòng cho giáo viên và học sinh, chạy không cần Internet. Tác giả: **Nguyễn Thanh Lương**.
 
 ## Tải về
@@ -18,7 +20,7 @@ Bộ phần mềm văn phòng cho giáo viên và học sinh, chạy không cầ
 
 1. Tải tệp ở trên và mở lên. Không cần quyền quản trị.
 2. Bấm **Tiếp tục**, rồi **Cài đặt**.
-3. Mở biểu tượng **EDU OFFICE** ngoài màn hình.
+3. Ngoài màn hình có biểu tượng riêng cho **EDU Văn bản**, **EDU Trình chiếu**, **EDU Bảng tính**, **EDU Sơ đồ**. Biểu tượng **EDU OFFICE** mở trang chung, chọn ứng dụng trong đó.
 
 Máy cần Windows 10 trở lên và trình duyệt Microsoft Edge hoặc Google Chrome.
 
